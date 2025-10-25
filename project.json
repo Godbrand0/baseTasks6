@@ -1,0 +1,32 @@
+{
+  "name": "TodoList DApp",
+  "version": "1.0.0",
+  "description": "A decentralized TodoList application built with Solidity and Next.js",
+  "type": "blockchain-dapp",
+  "technologies": [
+    "Solidity",
+    "Foundry",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Wagmi",
+    "OnchainKit"
+  ],
+  "directories": {
+    "contracts": "./src",
+    "tests": "./test",
+    "scripts": "./script",
+    "frontend": "./frontend/my-app"
+  },
+  "contracts": {
+    "TodoList": "./src/TodoList.sol"
+  },
+  "frontend": {
+    "framework": "Next.js",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS",
+    "web3": "Wagmi + OnchainKit"
+  },
+  "author": "",
+  "license": "MIT"
+}
